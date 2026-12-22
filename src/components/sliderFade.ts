@@ -38,7 +38,7 @@ class SliderFade {
       position: 'absolute',
       width: '100%',
       height: '100%',
-      scale: 1.2,
+      scale: 1.4,
     });
   }
 
@@ -46,8 +46,8 @@ class SliderFade {
     const st = gsap.timeline({
       scrollTrigger: {
         trigger: this.component,
-        start: 'top 20%',
-        end: 'bottom 20%',
+        start: 'top bottom',
+        end: 'bottom top',
         scrub: true,
         // markers: true,
       },

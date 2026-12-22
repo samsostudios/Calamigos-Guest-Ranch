@@ -30,5 +30,6 @@ window.Webflow.push(() => {
   loadComponent('[data-hero-parallax]', () => import('$components/heroParallax'));
   loadComponent('.component_slider-full', () => import('$components/sliderFade'));
   loadComponent('.component_slider-bento', () => import('$components/bentoSlider'));
+  loadComponent('[data-slider-mini]', () => import('$components/miniSlider'));
   loadComponent('.component_pop-form', () => import('src/forms/formPopup'));
 });
